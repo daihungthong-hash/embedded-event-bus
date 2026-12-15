@@ -1,0 +1,1 @@
+/home/kentafox/dev-code/embedded-event-bus-backup/target/debug/libembedded_event_bus.rlib: /home/kentafox/dev-code/embedded-event-bus-backup/src/bus.rs /home/kentafox/dev-code/embedded-event-bus-backup/src/event.rs /home/kentafox/dev-code/embedded-event-bus-backup/src/lib.rs /home/kentafox/dev-code/embedded-event-bus-backup/src/queue.rs
